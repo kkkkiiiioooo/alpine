@@ -1,0 +1,19 @@
+{
+  "name": "Alpine Dev Container",
+  "image": "mcr.microsoft.com/devcontainers/base:alpine",
+  "features": {
+    "git": "latest",
+    "node": "lts",
+    "python": "latest"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Blackboxapp.blackbox@2.8.13",
+        "Blackboxapp.agent@3.1.41",
+        "Continue.continue"
+      ]
+    }
+  },
+  "remoteUser": "root"
+}
